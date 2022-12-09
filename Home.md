@@ -1,1 +1,1 @@
-Welcome to the todo wiki!
+ChatGPT talk
