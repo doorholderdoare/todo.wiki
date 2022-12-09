@@ -1,0 +1,3 @@
+_Not a wiki, just a page where i'll be talking about the AI_
+
+So I started this project for fun, however it's now really starting to amaze me, I haven't done much to the code other than very minor tweaks and putting it together in a fashion that functions. Majority of the code is coded by AI, this includes all the imports, functions, if/elif/else statements and while loops, all I did was make the visual of the code look a tiny bit better, fixed some grammar that made little to no sense, but anything that made somewhat sense I have left completely untouched, other than adding a bit of colour to the text. The thing that fascinates me the most is the fact that it is able to fix its own mistakes by actually looking at the previous code it wrote.
